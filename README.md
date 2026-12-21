@@ -274,6 +274,11 @@
       <td><a href="https://docusaurus.io/">Docusaurus</a></td>
       <td>基于 React 的文档网站工具，适合需要文档版本和多语言组织的项目。</td>
     </tr>
+    <tr>
+      <td align="center" valign="middle">创作工作台</td>
+      <td><a href="https://github.com/AceDataCloud/Nexior">Nexior</a></td>
+      <td>MIT 开源应用，可自部署品牌工作台，让客户用参考图制作商品素材。模型调用按量计费，可先按<a href="https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide">商品图实操</a>核对输入、试用和验收流程。</td>
+    </tr>
   </tbody>
 </table>
 
